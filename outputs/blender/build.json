@@ -1,0 +1,154 @@
+{
+  "version": "5.2.1 LTS",
+  "renderer": "cycles",
+  "device": "METAL",
+  "resolution": "1920x1080",
+  "samples": 24,
+  "checks": [
+    {
+      "time_s": 0.0,
+      "geometries": 312,
+      "lines": {
+        "B01": {
+          "speed": 0.0,
+          "phase": 0.0,
+          "roller_angle": 0.0,
+          "gate": true,
+          "detected": false,
+          "auto": false,
+          "fed": 0
+        },
+        "B02": {
+          "speed": 0.0,
+          "phase": 0.0,
+          "roller_angle": 0.0,
+          "gate": true,
+          "detected": false,
+          "auto": false,
+          "fed": 0
+        }
+      },
+      "max_geom_position_m": 1.2001171561970796e-05,
+      "max_geom_rotation_component": 7.26813982165897e-07,
+      "bodies": 92,
+      "max_position_m": 3.1972989330009504e-07,
+      "max_rotation_rad": 2.1616058148749887e-07,
+      "max_px": 0.0010678182450486397,
+      "mean_px": 0.0001510304987813846,
+      "failed": [],
+      "cameras": {
+        "factory_overview": {
+          "points": 32,
+          "max_px": 0.00018940027956400568,
+          "mean_px": 0.00013063786150717513
+        },
+        "factory_top": {
+          "points": 32,
+          "max_px": 7.451599512906227e-05,
+          "mean_px": 3.252684371875288e-05
+        },
+        "factory_entrance": {
+          "points": 32,
+          "max_px": 0.0001955628476057031,
+          "mean_px": 8.804114692733611e-05
+        },
+        "factory_eye_level": {
+          "points": 32,
+          "max_px": 0.00012132062915701156,
+          "mean_px": 6.450215746599643e-05
+        },
+        "robot_hero": {
+          "points": 32,
+          "max_px": 0.00022787837234170336,
+          "mean_px": 0.0001214846767964732
+        },
+        "input_conveyor": {
+          "points": 32,
+          "max_px": 0.0004389603696233,
+          "mean_px": 0.0003435928891402844
+        },
+        "output_conveyor": {
+          "points": 32,
+          "max_px": 0.0001630185170025861,
+          "mean_px": 0.00011019607686257011
+        },
+        "cnc_machine": {
+          "points": 32,
+          "max_px": 0.00015916894955964828,
+          "mean_px": 6.810200053877343e-05
+        },
+        "assembly_station": {
+          "points": 32,
+          "max_px": 0.00024998788284150153,
+          "mean_px": 0.00011451435949544846
+        },
+        "quality_inspection": {
+          "points": 32,
+          "max_px": 0.00034168953598190757,
+          "mean_px": 0.0002555652486351047
+        },
+        "material_warehouse": {
+          "points": 32,
+          "max_px": 0.00016687180918926645,
+          "mean_px": 8.09269901383446e-05
+        },
+        "charging_station": {
+          "points": 9,
+          "max_px": 0.0005010965033678529,
+          "mean_px": 0.00027549292015404986
+        },
+        "industrial_details": {
+          "points": 32,
+          "max_px": 0.0003492281838397439,
+          "mean_px": 0.0002306432730543508
+        },
+        "monitor": {
+          "points": 32,
+          "max_px": 0.00018509734778617565,
+          "mean_px": 6.119705829278605e-05
+        },
+        "robot_front": {
+          "points": 32,
+          "max_px": 0.00021947531261999354,
+          "mean_px": 0.00016144750444462385
+        },
+        "robot_side": {
+          "points": 32,
+          "max_px": 0.00017341078088859105,
+          "mean_px": 0.00012525727578123407
+        },
+        "base": {
+          "points": 2,
+          "max_px": 0.00037958509395320827,
+          "mean_px": 0.00036147409657960995
+        },
+        "robot_follow": {
+          "points": 32,
+          "max_px": 0.00038558779048004737,
+          "mean_px": 0.0002616299176392313
+        },
+        "wrist": {
+          "points": 11,
+          "max_px": 0.0010678182450486397,
+          "mean_px": 0.0004894055749029593
+        },
+        "B01_camera": {
+          "points": 13,
+          "max_px": 0.0002786267094734285,
+          "mean_px": 0.0001395225195012208
+        },
+        "B02_camera": {
+          "points": 11,
+          "max_px": 0.00034958893583917754,
+          "mean_px": 0.00014681228860091453
+        },
+        "D01_camera": {
+          "points": 5,
+          "max_px": 0.0002594108674789041,
+          "mean_px": 0.00020142162265676596
+        }
+      }
+    }
+  ],
+  "renders": []
+}
