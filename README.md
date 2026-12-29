@@ -1,6 +1,6 @@
 # TidyBot at the precision parts conveyor
 
-[Watch the 32-second tour](https://raw.githubusercontent.com/coolbeevip/mujoco-tidybot-factory/main/outputs/factory.mp4) · [中文快速上手](docs/guide.zh-CN.md) · [Floor plan](docs/layout.png) · [Validation](docs/validation.md)
+[Watch the 32-second tour](https://raw.githubusercontent.com/coolbeevip/mujoco-tidybot-factory/main/outputs/factory.mp4) · [Quick start](docs/quickstart.md) · [Floor plan](docs/layout.png) · [Validation](docs/validation.md)
 
 ![Stanford TidyBot inspecting a machined flange at the B01 stop, rendered in Blender](outputs/blender/robot_hero.png)
 
