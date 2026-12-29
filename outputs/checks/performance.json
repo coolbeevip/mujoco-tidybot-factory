@@ -1,0 +1,25 @@
+{
+  "resolution": [
+    960,
+    540
+  ],
+  "camera": "robot_hero",
+  "warmup": 10,
+  "frames": 90,
+  "steps_per_frame": 16,
+  "method": "Unpaced offscreen RGB readback including stepping. No disk IO or display vsync.",
+  "results": {
+    "low": {
+      "elapsed_s": 1.6571447921451181,
+      "fps": 54.31028141089472
+    },
+    "balanced": {
+      "elapsed_s": 5.929861875018105,
+      "fps": 15.17741928849316
+    },
+    "high": {
+      "elapsed_s": 6.0130432499572635,
+      "fps": 14.967462607331099
+    }
+  }
+}
