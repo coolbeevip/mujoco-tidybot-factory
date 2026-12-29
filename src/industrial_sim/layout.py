@@ -70,7 +70,7 @@ def _envelope(row, height):
     return [[*corners.min(0).round(8).tolist(), 0], [*corners.max(0).round(8).tolist(), height]]
 
 
-def _line_parts(zone, row):
+def _line_parts(zone, row, offsets_y=None):
     width, depth, height = row[4:]
     offsets = [(width/2 - 0.21, 0), (0.20, 0), (-0.59, 0)]
     offsets.extend((-width/2 + 0.50 + dx, depth/2 + 0.136) for dx in (-0.108, 0.108))
@@ -79,6 +79,8 @@ def _line_parts(zone, row):
         name = f"{zone}_part_{index:02}"
         meta = parts.describe(kind)
         local = [*xy, height + meta["size_m"][2]/2 + 0.0002]
+        if offsets_y is not None and index in (1,2):
+            local[1] += offsets_y[(0 if zone=="B01" else 2)+index-1]
         angle = radians(row[3])
         inventory[name] = dict(
             **meta, id=name, zone=zone, category="workpiece", movable=True,
@@ -147,7 +149,7 @@ def registry(cfg):
                                       size_m=list(dims)) for name, p, dims in regions],
         )
         if kind == "line":
-            info.update(parts=_line_parts(zone, row), speed_range_m_s=[0, 0.30],
+            info.update(parts=_line_parts(zone, row, cfg.get("lateral_m")), speed_range_m_s=[0, 0.30],
                         actuator=zone + "_gate_drive", control_range_m=[0, 0.062],
                         sensor=zone + "_photoeye")
         elif kind == "cnc":
@@ -202,10 +204,10 @@ def _grid(cfg, obstacles):
         distance[origin] = 0
     while queue:
         i, j = queue.popleft()
-        for k, l in ((i-1, j), (i+1, j), (i, j-1), (i, j+1)):
-            if 0 <= k <= rows and 0 <= l <= columns and free[k, l] and distance[k, l] < 0:
-                distance[k, l] = distance[i, j] + 1
-                queue.append((k, l))
+        for k, col in ((i-1, j), (i+1, j), (i, j-1), (i, j+1)):
+            if 0 <= k <= rows and 0 <= col <= columns and free[k, col] and distance[k, col] < 0:
+                distance[k, col] = distance[i, j] + 1
+                queue.append((k, col))
     return distance, clearance
 
 

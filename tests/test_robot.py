@@ -78,3 +78,37 @@ def test_reject_unreachable_targets(model):
         robot.pose(model, "bench", {"C02": {"dock": (0, 0, 0), "operation_world_m": [8, 0, 1]}})
     with pytest.raises(ValueError, match="Unknown"):
         robot.pose(model, "missing")
+
+
+def test_wheels_are_only_visual(model):
+    original = mj.MjModel.from_xml_path(str(robot.UPSTREAM))
+    for property_name in ("mass", "inertia", "ipos", "iquat"):
+        np.testing.assert_allclose(getattr(model.body("base_link"), property_name),
+                                   getattr(original.body("base_link"), property_name))
+    wheels = [model.geom(i) for i in range(model.ngeom)
+              if model.geom(i).name.endswith(("_tire", "_hub"))]
+    assert len(wheels) == 8
+    assert all(g.group[0] == 2 and not g.contype[0] and not g.conaffinity[0] for g in wheels)
+    for wheel in wheels:
+        if wheel.name.endswith("_tire"):
+            assert wheel.pos[2] == pytest.approx(wheel.size[0])
+
+
+def test_assembled_factory_contacts_and_stationary_pads():
+    """Check every physics step for transients after loading a full factory key."""
+    from industrial_sim.runtime import Factory
+
+    env = Factory(robot.ROOT / "scenes/mujoco/scene.xml")
+    m, d = env.model, env.data
+    chassis = m.body("base_link").id
+    attached = m.body_rootid[m.geom_bodyid] == chassis
+    axes = m.jnt_qposadr[m.body_rootid[m.jnt_bodyid] == chassis]
+    for name in robot.PRESETS:
+        env.reset(name)
+        initial, tip = d.qpos[axes].copy(), robot.pad_tip(d)
+        for _ in range(round(1 / m.opt.timestep)):
+            env.step(1)
+            assert not any(attached[c.geom1] or attached[c.geom2] for c in d.contact), name
+            assert np.max(np.abs(initial - d.qpos[axes])) < .005, name
+            assert np.linalg.norm(tip - robot.pad_tip(d)) < .0005, name
+        assert not d.warning.number.any(), name

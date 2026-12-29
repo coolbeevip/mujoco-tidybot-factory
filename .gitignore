@@ -11,3 +11,9 @@ MUJOCO_LOG.TXT
 work/
 runs/
 *.log
+.ruff_cache/
+scenes/mujoco/*.xml
+scenes/mujoco/*.json
+!scenes/mujoco/scene.xml
+!scenes/mujoco/scene.json
+!scenes/mujoco/training_contract.json

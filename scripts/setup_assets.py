@@ -35,8 +35,10 @@ def main():
         print(f"{manifest['name']} verified {len(manifest['sha256'])} files")
     for scene in ("scene.xml", "scene_base.xml"):
         model = mj.MjModel.from_xml_path(str(robot / scene))
-        print(f"{scene} compiled with {model.nmesh} meshes, "
-              f"{model.njnt} joints and {model.ncam} cameras")
+        print(
+            f"{scene} compiled with {model.nmesh} meshes, "
+            f"{model.njnt} joints and {model.ncam} cameras"
+        )
 
 
 if __name__ == "__main__":

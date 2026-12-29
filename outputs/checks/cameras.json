@@ -1,0 +1,653 @@
+{
+  "ok": true,
+  "xml_sha256": "75a60974cfd49119ea5781150c46eb13b26f0aca55e4ab446417134732482bca",
+  "mujoco": "4.0.0",
+  "time_s": 0.0,
+  "camera_count": 22,
+  "subset": false,
+  "missing": [],
+  "unknown": [],
+  "registry_matches": true,
+  "names_aligned": true,
+  "method": "Pixel-centre rays on a 23 by 17 grid. Use 3 by 3 patches sharing one geom ID. Require at least 15 matching rays, at least 90% ID agreement and 95% of matched depths within 1 mm plus 0.2% of optical-axis depth.",
+  "views": {
+    "factory_overview": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 74,
+        "geom_id_matches": 74,
+        "depth_matches": 74,
+        "median_error_m": 0.001370125364934971,
+        "p95_error_m": 0.0024454744326440894,
+        "max_error_m": 0.0033170794103298817
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 56,
+      "depth_range_m": [
+        8.955604553222656,
+        44.99113464355469
+      ]
+    },
+    "factory_top": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 171,
+        "geom_id_matches": 171,
+        "depth_matches": 171,
+        "median_error_m": 0.0007049560546867895,
+        "p95_error_m": 0.001433066674600525,
+        "max_error_m": 0.0030897929509166033
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 60,
+      "depth_range_m": [
+        16.199195861816406,
+        44.99113464355469
+      ]
+    },
+    "factory_entrance": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 285,
+        "geom_id_matches": 283,
+        "depth_matches": 283,
+        "median_error_m": 0.00016882371128534857,
+        "p95_error_m": 0.0010622615186685277,
+        "max_error_m": 0.001783593269559347
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 57,
+      "depth_range_m": [
+        2.0219953060150146,
+        14.396738052368164
+      ]
+    },
+    "factory_eye_level": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 297,
+        "geom_id_matches": 290,
+        "depth_matches": 290,
+        "median_error_m": 0.00019052276946940339,
+        "p95_error_m": 0.0008680768974802969,
+        "max_error_m": 0.002078540737374013
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 42,
+      "depth_range_m": [
+        2.558952569961548,
+        12.253426551818848
+      ]
+    },
+    "robot_hero": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 301,
+        "geom_id_matches": 293,
+        "depth_matches": 293,
+        "median_error_m": 3.5523508658208414e-05,
+        "p95_error_m": 0.0006655964084959718,
+        "max_error_m": 0.0009692679929766967
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 38,
+      "depth_range_m": [
+        1.642541527748108,
+        11.762887001037598
+      ]
+    },
+    "input_conveyor": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 309,
+        "geom_id_matches": 293,
+        "depth_matches": 293,
+        "median_error_m": 5.8394509198755884e-05,
+        "p95_error_m": 0.00037831322877988037,
+        "max_error_m": 0.0010631774175049458
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 39,
+      "depth_range_m": [
+        1.835340976715088,
+        12.832392692565918
+      ]
+    },
+    "output_conveyor": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 341,
+        "geom_id_matches": 331,
+        "depth_matches": 331,
+        "median_error_m": 9.386159571533881e-05,
+        "p95_error_m": 0.0004675466341188539,
+        "max_error_m": 0.0007550239386837632
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 18,
+      "depth_range_m": [
+        2.115067720413208,
+        11.121163368225098
+      ]
+    },
+    "cnc_machine": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 303,
+        "geom_id_matches": 278,
+        "depth_matches": 278,
+        "median_error_m": 5.113506364051723e-05,
+        "p95_error_m": 0.000301386089578548,
+        "max_error_m": 0.0012342986301758785
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 9,
+      "depth_range_m": [
+        1.6371737718582153,
+        9.375222206115723
+      ]
+    },
+    "assembly_station": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 350,
+        "geom_id_matches": 341,
+        "depth_matches": 341,
+        "median_error_m": 4.2230716061020246e-05,
+        "p95_error_m": 0.00021339117815255548,
+        "max_error_m": 0.0004909128022472231
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 6,
+      "depth_range_m": [
+        1.5202497243881226,
+        7.254549980163574
+      ]
+    },
+    "quality_inspection": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 334,
+        "geom_id_matches": 325,
+        "depth_matches": 325,
+        "median_error_m": 6.44465868400168e-05,
+        "p95_error_m": 0.0006210571169056324,
+        "max_error_m": 0.0008183827571599522
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 18,
+      "depth_range_m": [
+        1.838631272315979,
+        11.14593505859375
+      ]
+    },
+    "material_warehouse": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 314,
+        "geom_id_matches": 306,
+        "depth_matches": 306,
+        "median_error_m": 3.59704686222484e-05,
+        "p95_error_m": 0.0002624276363498712,
+        "max_error_m": 0.0016849366347795325
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 8,
+      "depth_range_m": [
+        1.2966949939727783,
+        8.507622718811035
+      ]
+    },
+    "charging_station": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 373,
+        "geom_id_matches": 373,
+        "depth_matches": 373,
+        "median_error_m": 3.508499649207408e-05,
+        "p95_error_m": 0.0001269386767527081,
+        "max_error_m": 0.000550916800863499
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 3,
+      "depth_range_m": [
+        1.2785205841064453,
+        4.421631336212158
+      ]
+    },
+    "industrial_details": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 329,
+        "geom_id_matches": 325,
+        "depth_matches": 325,
+        "median_error_m": 6.62222443681415e-06,
+        "p95_error_m": 0.00022984173975793012,
+        "max_error_m": 0.0013796170300979238
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 28,
+      "depth_range_m": [
+        0.596760630607605,
+        10.47441577911377
+      ]
+    },
+    "monitor": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 305,
+        "geom_id_matches": 304,
+        "depth_matches": 302,
+        "median_error_m": 9.935755001944102e-05,
+        "p95_error_m": 0.0018914533130315293,
+        "max_error_m": 0.0077874102993011896
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 33,
+      "depth_range_m": [
+        0.7676295042037964,
+        21.977678298950195
+      ]
+    },
+    "robot_front": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 323,
+        "geom_id_matches": 316,
+        "depth_matches": 316,
+        "median_error_m": 3.484242247808744e-05,
+        "p95_error_m": 0.00082201553183614,
+        "max_error_m": 0.0012042152561164698
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 46,
+      "depth_range_m": [
+        0.8165137767791748,
+        13.608597755432129
+      ]
+    },
+    "robot_side": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 316,
+        "geom_id_matches": 296,
+        "depth_matches": 296,
+        "median_error_m": 5.994815352639016e-05,
+        "p95_error_m": 0.0007833760115136812,
+        "max_error_m": 0.0020772768738090974
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 35,
+      "depth_range_m": [
+        1.6216474771499634,
+        10.473541259765625
+      ]
+    },
+    "base": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 380,
+        "geom_id_matches": 380,
+        "depth_matches": 380,
+        "median_error_m": 3.3306700789048627e-07,
+        "p95_error_m": 4.12226690076345e-06,
+        "max_error_m": 0.000700472738734248
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 3,
+      "depth_range_m": [
+        0.24162809550762177,
+        0.9277696013450623
+      ]
+    },
+    "robot_follow": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 343,
+        "geom_id_matches": 330,
+        "depth_matches": 330,
+        "median_error_m": 3.030589866548361e-05,
+        "p95_error_m": 0.0006998763692010358,
+        "max_error_m": 0.0010970496511433225
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 36,
+      "depth_range_m": [
+        1.7923853397369385,
+        10.920587539672852
+      ]
+    },
+    "wrist": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 382,
+        "geom_id_matches": 382,
+        "depth_matches": 382,
+        "median_error_m": 2.589295997473817e-07,
+        "p95_error_m": 3.899276214178182e-07,
+        "max_error_m": 1.6916532304123155e-06
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 10,
+      "depth_range_m": [
+        0.11896688491106033,
+        0.9387601017951965
+      ]
+    },
+    "B01_camera": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 390,
+        "geom_id_matches": 390,
+        "depth_matches": 390,
+        "median_error_m": 1.286745071382711e-06,
+        "p95_error_m": 1.551866531335211e-06,
+        "max_error_m": 1.551866531390722e-06
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 2,
+      "depth_range_m": [
+        0.40579965710639954,
+        0.4729979932308197
+      ]
+    },
+    "B02_camera": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 391,
+        "geom_id_matches": 391,
+        "depth_matches": 391,
+        "median_error_m": 1.286745071382711e-06,
+        "p95_error_m": 3.3342670427705112e-06,
+        "max_error_m": 3.334267043575423e-06
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 3,
+      "depth_range_m": [
+        0.4267992377281189,
+        1.2179991006851196
+      ]
+    },
+    "D01_camera": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 391,
+        "geom_id_matches": 391,
+        "depth_matches": 391,
+        "median_error_m": 2.577304839990191e-06,
+        "p95_error_m": 3.929138183478287e-06,
+        "max_error_m": 3.929138183589309e-06
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 1,
+      "depth_range_m": [
+        0.5364984273910522,
+        0.6399974226951599
+      ]
+    }
+  }
+}

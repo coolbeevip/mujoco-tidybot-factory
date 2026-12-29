@@ -1,0 +1,760 @@
+{
+  "scene": "scenes/mujoco/scene.xml",
+  "sha256": {
+    "scenes/mujoco/scene.xml": "75a60974cfd49119ea5781150c46eb13b26f0aca55e4ab446417134732482bca",
+    "assets/stanford_tidybot/assets/base/bumper.stl": "712604bd2164514772c83275001aecb98adb57698a09692ce8614ddc28a3d163",
+    "assets/stanford_tidybot/assets/base/bottom_plate.stl": "329c784ee2e87155c9d85026586ccc524b089b59608ec3240e2350a73835cef2",
+    "assets/stanford_tidybot/assets/base/body.stl": "5c14e25d607f2fdb25edb61da8caac79d12acaa9a0f06571eaa22de9b7f34b59",
+    "assets/stanford_tidybot/assets/base/top_plate.stl": "57d77eba37836197375bb5d0c420f1ea3f128f45a1147f1923b5090833e83177",
+    "assets/stanford_tidybot/assets/base/arm_plate.stl": "373ce9aba1204fd58f1a5c1d0c48837e3294bb681e9bf7279830b1bb59c5c31c",
+    "assets/stanford_tidybot/assets/gen3/base_link.stl": "3e38517e653d58f4160cfdcee34c9dea983d8b3ecb8f2c147444f58235335260",
+    "assets/stanford_tidybot/assets/gen3/shoulder_link.stl": "a98e232e5197f09e9cd520e7a450c21bcec74bc49e2a19ce7cf86c5dc25f2e18",
+    "assets/stanford_tidybot/assets/gen3/half_arm_1_link.stl": "8df461a71780d8e2d09104a507584424279d85173adf14867e359f7e58b3bba7",
+    "assets/stanford_tidybot/assets/gen3/half_arm_2_link.stl": "8a9f38de21648804b3ab7076ec73726031f2ade7c95eb2541d070553e025407b",
+    "assets/stanford_tidybot/assets/gen3/forearm_link.stl": "a00d96d2c7ec37e9fe4c5fb6d3fa2b4386dfd48fea5ac25632f4cb83b3505105",
+    "assets/stanford_tidybot/assets/gen3/spherical_wrist_1_link.stl": "0b97a5e3b2de535344f8e8d4176d77f0cdb3455b235f35430fa0413208856e66",
+    "assets/stanford_tidybot/assets/gen3/spherical_wrist_2_link.stl": "12271fb7d0ee78fb5642424cf5078be20f0476061e74203db964b674031ce879",
+    "assets/stanford_tidybot/assets/gen3/bracelet_with_vision_link.stl": "8bb05e420a88532b4eee3948a0047fb8e7f341c3e5cc971d54e97e2aaffcf878",
+    "assets/stanford_tidybot/assets/2f85/base.stl": "1c7b9f2bd92d705fc4e897c94e905973a3c05f406845e942229433deb7041453",
+    "assets/stanford_tidybot/assets/2f85/driver.stl": "bbd6e868b1778bead60d2516c7ede581d7ad4e431744b1828757d6ea5129c112",
+    "assets/stanford_tidybot/assets/2f85/coupler.stl": "d5ee95e62f8415bf5b6e503c831a958f5fc1990bf9b2865329ec38a28932727c",
+    "assets/stanford_tidybot/assets/2f85/follower.stl": "633793332c081641ce200df27a40643cc293b29956e3cb5cb29cb811c33ef1c7",
+    "assets/stanford_tidybot/assets/2f85/pad.stl": "4af1fa8d9bb285abecbf5dfc88e74cb30f059a7a074c2030dc35e9ee4316019d",
+    "assets/stanford_tidybot/assets/2f85/silicone_pad.stl": "ca20c0fa61e6d3ce7b04bed25360e048e31dfd88ace04187aa6d9e8f4ca3fd0f",
+    "assets/stanford_tidybot/assets/2f85/spring_link.stl": "4fb74a8a0d76c0e471cf19fd48bc676fd5b19123798e7a39eb6aa56869354283",
+    "assets/native/belt.png": "b0ed6854b6c8d345507ea18ee3f419cd4b12bdda86f5e4186b53b2c617bae23b",
+    "assets/native/wood.png": "50187df3c6b8523d4a90faba7bedb3f00f2eb98c4c8248c7715ef89a24656bcd",
+    "assets/native/concrete.png": "49b77dc10a097cb25669c4bb677af320e195b6f9d0057d6ed5b5230fa8ea47d9",
+    "assets/native/print_42ed96d0a70a.png": "4590f03a418af6a0315a099da339e7bacfef52a708761f43b1a00d82a3fa4a17",
+    "assets/native/print_aa7110168344.png": "750c3f0c8f67c741fd2a14af63cab622e86496a39fe7f067eb83923e3f1d0b87",
+    "assets/native/print_ad7d4460d01d.png": "08ac3698202e32868a51c849449fe02eb30ee61068df383db902dea37820a4be",
+    "assets/native/print_4522aecad001.png": "bfc18831ad840c10c8abb4652796ccfac053375bcc97e1d07a95fa89b6338712",
+    "assets/native/print_35c4bbb30c29.png": "0456c6900117b65dbda083c5900eceb0afe97e070f9a1a92139a26de3b9c93af",
+    "assets/native/print_5fe286f69e3c.png": "6939e52a16e26e96e6f0aadc21182cc0e042b0a53ac8bf1474ce21c34377a785",
+    "assets/native/print_57cdf403f175.png": "fb52e5f65d94c4016d4e10c4dc2a3805897e239804e2e68505d58e1ec146f7fc",
+    "assets/native/print_1678266bd69d.png": "32cf8894912fe804a92db69af1a0789f122aa748f5d85e32059079f8cec23834",
+    "assets/native/print_6f628e8b9e4d.png": "2c8ea2a57df934e9444804c7f6da2e97e2e5c1722fe2d430e398895da88cf11c",
+    "assets/native/print_25553ee67374.png": "ee106ae9fbc5c5eeb11fa96f6b3edc63719e50d22d900d82fac4194a21766519",
+    "assets/native/print_91172c89a9cc.png": "6dba1c59496d3c3b91c48754b39b89ca93cd1226559dacd115487acad73faa4d",
+    "assets/native/print_745c54b81431.png": "d1127752840a6f9495ba4146dfb2c4c3872d8bf31af16357a405a452d8377ef2",
+    "assets/native/print_a74ea6fab60a.png": "34ab902269463e3790d0cbd3d65366e268685c9d85a4b4ef2030395a7305b3ff",
+    "assets/native/print_96d6f0ea2987.png": "8999641e39c585ca69e162db93ce1250f1889a8c53eb7448fe0239a3a8d798f9",
+    "assets/native/print_1179b6b839ab.png": "dd05b2844dd10eb1800d05279594638d35e2e694dc091325ad3c2f7e4adcb95a",
+    "assets/native/print_c76560d286fd.png": "be6adb3194c14e34c1c919d546a81f26bef32b0ea7458c119c8eaa419eda1aba",
+    "assets/native/print_e863c83dc00c.png": "f7bee8c80c09a8ba951676ec8654da04feaae8bd76e070c3d6c759b16ae4f5e2",
+    "assets/native/print_d9abfd85ab00.png": "3e658c86f82c091f7b5752d2b62f83e0400e0bd503f6c512b7d0e1f8d4ac9bce",
+    "assets/native/print_65cb9df76fbb.png": "d3ffb2248295fd5249abdc550eb95309969e6a848fcfae94b88e5a2cac9fae65",
+    "assets/native/print_a63be1c7b7b5.png": "632f604d7a3e8945fd1358dfa325b96bee0b1ebadb13f54921a2cec4dcc320b5",
+    "assets/native/print_84e1ecdf1104.png": "2cb015b482c48fcf0bafe79169416bf48f9dc381531d26bf1dbad76e75e3d200",
+    "assets/native/print_90f8dd3b16a5.png": "7aee75fb2f37dfefc80ee64ba5e47e7ad70abc2962caf5cc2706f3ed6c3178fd",
+    "assets/native/print_975151aa2ecd.png": "37bbb478d677684ab7f0546238500b87371929b6284cd8d084f9c4215e8d9552",
+    "assets/native/print_c13326883fed.png": "61aff04f4aae5225dee76dd4ba9fafa7b9ce78a967448a01cddde253db96f8e1",
+    "assets/native/print_2e3e551ce82c.png": "6c94191829ce47a972827017f8b9469687632aefac7d4a241e3b0091beb15ba1",
+    "assets/native/print_6971b4cde3f4.png": "bf82f18881c09cdea60c61bc78e10f2b9f99a79a12f909a412bc283ffd990404",
+    "assets/native/print_9bf73734b8c4.png": "633b0875b431079a3279dda3314a6010d36294492dcead7095e94c0361dae51c",
+    "assets/native/print_c51f4328e57b.png": "e6d409f281c5e0612aa669f5f224fad828a2ca10df30f559d0cd09c978a770fe",
+    "assets/native/print_b3bbdda3805c.png": "6886db9f08d5d9da42692d8ec408f0a74121980f057546e66f20f688bd54b7a3",
+    "assets/native/print_2e9ad7ae1e2f.png": "765af57259e99ce068de8e76a8aead2b042457b9230e5b94d921d46765b4d13b",
+    "assets/native/print_2b97af53f3fb.png": "1b4a424b99e3b6593f8f5f57f579927012dffaa6ae6eb6615d7ad52a4fb39832",
+    "configs/factory.json": "3ec3daac675271dafd114394b54cd695a41987e534092c59def88d1342c3068d",
+    "configs/materials.json": "1bc1f6c3b5529f68ed16e05b2bbeed06ee4f159c0a319a53e73f3793f684d071"
+  },
+  "mujoco": "4.0.0",
+  "frame": "SI, Z up, right-handed. Quaternions in wxyz order.",
+  "scope": "Planar TidyBot with static pose presets and independently actuated equipment. No wheel contact study, mobile manipulation policy or verified grasp.",
+  "physics": {
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "integrator": "mjINT_IMPLICITFAST",
+    "solver": "mjSOL_NEWTON",
+    "cone": "mjCONE_ELLIPTIC",
+    "iterations": 100,
+    "tolerance": 1e-08
+  },
+  "dimensions": {
+    "nq": 91,
+    "nv": 81,
+    "na": 0,
+    "nu": 14
+  },
+  "robot_joints": {
+    "joint_x": {
+      "qpos": 0,
+      "qvel": 0,
+      "unit": "m",
+      "limits": null
+    },
+    "joint_y": {
+      "qpos": 1,
+      "qvel": 1,
+      "unit": "m",
+      "limits": null
+    },
+    "joint_th": {
+      "qpos": 2,
+      "qvel": 2,
+      "unit": "rad",
+      "limits": null
+    },
+    "joint_1": {
+      "qpos": 3,
+      "qvel": 3,
+      "unit": "rad",
+      "limits": null
+    },
+    "joint_2": {
+      "qpos": 4,
+      "qvel": 4,
+      "unit": "rad",
+      "limits": [
+        -2.24,
+        2.24
+      ]
+    },
+    "joint_3": {
+      "qpos": 5,
+      "qvel": 5,
+      "unit": "rad",
+      "limits": null
+    },
+    "joint_4": {
+      "qpos": 6,
+      "qvel": 6,
+      "unit": "rad",
+      "limits": [
+        -2.57,
+        2.57
+      ]
+    },
+    "joint_5": {
+      "qpos": 7,
+      "qvel": 7,
+      "unit": "rad",
+      "limits": null
+    },
+    "joint_6": {
+      "qpos": 8,
+      "qvel": 8,
+      "unit": "rad",
+      "limits": [
+        -2.09,
+        2.09
+      ]
+    },
+    "joint_7": {
+      "qpos": 9,
+      "qvel": 9,
+      "unit": "rad",
+      "limits": null
+    },
+    "right_driver_joint": {
+      "qpos": 10,
+      "qvel": 10,
+      "unit": "rad",
+      "limits": [
+        0.0,
+        0.8
+      ]
+    },
+    "right_coupler_joint": {
+      "qpos": 11,
+      "qvel": 11,
+      "unit": "rad",
+      "limits": [
+        -1.57,
+        0.0
+      ]
+    },
+    "right_spring_link_joint": {
+      "qpos": 12,
+      "qvel": 12,
+      "unit": "rad",
+      "limits": [
+        -0.29670597283,
+        0.8
+      ]
+    },
+    "right_follower_joint": {
+      "qpos": 13,
+      "qvel": 13,
+      "unit": "rad",
+      "limits": [
+        -0.872664,
+        0.872664
+      ]
+    },
+    "left_driver_joint": {
+      "qpos": 14,
+      "qvel": 14,
+      "unit": "rad",
+      "limits": [
+        0.0,
+        0.8
+      ]
+    },
+    "left_coupler_joint": {
+      "qpos": 15,
+      "qvel": 15,
+      "unit": "rad",
+      "limits": [
+        -1.57,
+        0.0
+      ]
+    },
+    "left_spring_link_joint": {
+      "qpos": 16,
+      "qvel": 16,
+      "unit": "rad",
+      "limits": [
+        -0.29670597283,
+        0.8
+      ]
+    },
+    "left_follower_joint": {
+      "qpos": 17,
+      "qvel": 17,
+      "unit": "rad",
+      "limits": [
+        -0.872664,
+        0.872664
+      ]
+    }
+  },
+  "actuators": {
+    "joint_x": {
+      "index": 0,
+      "limits": null
+    },
+    "joint_y": {
+      "index": 1,
+      "limits": null
+    },
+    "joint_th": {
+      "index": 2,
+      "limits": null
+    },
+    "joint_1": {
+      "index": 3,
+      "limits": null
+    },
+    "joint_2": {
+      "index": 4,
+      "limits": [
+        -2.2497294058206907,
+        2.2497294058206907
+      ]
+    },
+    "joint_3": {
+      "index": 5,
+      "limits": null
+    },
+    "joint_4": {
+      "index": 6,
+      "limits": [
+        -2.5795966344476193,
+        2.5795966344476193
+      ]
+    },
+    "joint_5": {
+      "index": 7,
+      "limits": null
+    },
+    "joint_6": {
+      "index": 8,
+      "limits": [
+        -2.0996310901491784,
+        2.0996310901491784
+      ]
+    },
+    "joint_7": {
+      "index": 9,
+      "limits": null
+    },
+    "fingers_actuator": {
+      "index": 10,
+      "limits": [
+        0.0,
+        255.0
+      ]
+    },
+    "C01_door_drive": {
+      "index": 11,
+      "limits": [
+        0.0,
+        0.96
+      ]
+    },
+    "B01_gate_drive": {
+      "index": 12,
+      "limits": [
+        0.0,
+        0.062
+      ]
+    },
+    "B02_gate_drive": {
+      "index": 13,
+      "limits": [
+        0.0,
+        0.062
+      ]
+    }
+  },
+  "lines": {
+    "B01": {
+      "speed_m_s": [
+        0,
+        0.3
+      ],
+      "raised_m": 0,
+      "lowered_m": 0.062,
+      "gate": "B01_gate_drive",
+      "photoeye": "B01_photoeye",
+      "inventory": [
+        "flange",
+        "carriage",
+        "sleeve",
+        "carton",
+        "coupling"
+      ]
+    },
+    "B02": {
+      "speed_m_s": [
+        0,
+        0.3
+      ],
+      "raised_m": 0,
+      "lowered_m": 0.062,
+      "gate": "B02_gate_drive",
+      "photoeye": "B02_photoeye",
+      "inventory": [
+        "gear",
+        "module",
+        "housing",
+        "plug",
+        "billet"
+      ]
+    }
+  },
+  "presets": {
+    "line": {
+      "robot_qpos": [
+        -0.9,
+        -1.0,
+        3.141592654,
+        0.002410895193,
+        0.5532582833,
+        3.141592654,
+        -0.4783530236,
+        0.0,
+        -1.889981347,
+        -1.570796327,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        -0.9,
+        -1.0,
+        3.141592654,
+        0.002410895193,
+        0.5438128566,
+        3.141469114,
+        -0.4741913398,
+        -1.003550393e-05,
+        -1.888638369,
+        -1.570795635,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "charging": {
+      "robot_qpos": [
+        -5.6,
+        -5.91,
+        -1.570796327,
+        0.0,
+        -0.34906585,
+        3.14159265,
+        -2.54818071,
+        0.0,
+        -0.87266463,
+        1.57079633,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        -5.6,
+        -5.91,
+        -1.570796327,
+        0.0,
+        -0.3493042951,
+        3.141673603,
+        -2.544503109,
+        -1.458880366e-05,
+        -0.872381815,
+        1.570796109,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "aisle": {
+      "robot_qpos": [
+        0.0,
+        0.0,
+        1.570796327,
+        0.0,
+        0.26179939,
+        3.14159265,
+        -2.26892803,
+        0.0,
+        0.95993109,
+        1.57079633,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        0.0,
+        0.0,
+        1.570796327,
+        0.0,
+        0.2552262439,
+        3.14153139,
+        -2.264957418,
+        -1.034316176e-05,
+        0.9655848004,
+        1.570793161,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bench": {
+      "robot_qpos": [
+        3.5,
+        2.82,
+        1.570796327,
+        0.001928715481,
+        0.5084621361,
+        3.141592654,
+        -0.5847632831,
+        0.0,
+        -1.298367234,
+        -1.570796327,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        3.5,
+        2.82,
+        1.570796327,
+        0.001928715481,
+        0.4986232729,
+        3.141478196,
+        -0.579819745,
+        -1.038618689e-05,
+        -1.294431594,
+        -1.570794167,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "extended": {
+      "robot_qpos": [
+        -0.9,
+        -1.0,
+        3.141592654,
+        0.002410895193,
+        0.02488094138,
+        3.141592654,
+        -1.216445403,
+        0.0,
+        -0.9802663095,
+        -1.570796327,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        -0.9,
+        -1.0,
+        3.141592654,
+        0.002410895193,
+        0.01927065897,
+        3.141586805,
+        -1.211085283,
+        -1.106564576e-05,
+        -0.9757004371,
+        -1.570793805,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stowed": {
+      "robot_qpos": [
+        0.0,
+        -3.0,
+        1.570796327,
+        0.0,
+        -0.34906585,
+        3.14159265,
+        -2.54818071,
+        0.0,
+        -0.87266463,
+        1.57079633,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ctrl": [
+        0.0,
+        -3.0,
+        1.570796327,
+        0.0,
+        -0.3493042951,
+        3.141673603,
+        -2.544503109,
+        -1.458880366e-05,
+        -0.872381815,
+        1.570796109,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "cameras": {
+    "factory_overview": {
+      "body": "world",
+      "vertical_fov_deg": 67.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "factory_top": {
+      "body": "world",
+      "vertical_fov_deg": 51.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "factory_entrance": {
+      "body": "world",
+      "vertical_fov_deg": 69.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "factory_eye_level": {
+      "body": "world",
+      "vertical_fov_deg": 56.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "robot_hero": {
+      "body": "world",
+      "vertical_fov_deg": 50.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "input_conveyor": {
+      "body": "world",
+      "vertical_fov_deg": 44.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "output_conveyor": {
+      "body": "world",
+      "vertical_fov_deg": 50.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "cnc_machine": {
+      "body": "world",
+      "vertical_fov_deg": 72.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "assembly_station": {
+      "body": "world",
+      "vertical_fov_deg": 50.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "quality_inspection": {
+      "body": "world",
+      "vertical_fov_deg": 48.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "material_warehouse": {
+      "body": "world",
+      "vertical_fov_deg": 76.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "charging_station": {
+      "body": "world",
+      "vertical_fov_deg": 47.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "industrial_details": {
+      "body": "world",
+      "vertical_fov_deg": 41.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "monitor": {
+      "body": "world",
+      "vertical_fov_deg": 68.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "robot_front": {
+      "body": "world",
+      "vertical_fov_deg": 48.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "robot_side": {
+      "body": "world",
+      "vertical_fov_deg": 49.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "base": {
+      "body": "base_link",
+      "vertical_fov_deg": 52.23384539951277,
+      "resolution_px": [
+        640,
+        360
+      ]
+    },
+    "robot_follow": {
+      "body": "base_link",
+      "vertical_fov_deg": 56.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "wrist": {
+      "body": "bracelet_link",
+      "vertical_fov_deg": 41.83792730009236,
+      "resolution_px": [
+        640,
+        480
+      ]
+    },
+    "B01_camera": {
+      "body": "B01",
+      "vertical_fov_deg": 61.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "B02_camera": {
+      "body": "B02",
+      "vertical_fov_deg": 61.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    },
+    "D01_camera": {
+      "body": "D01",
+      "vertical_fov_deg": 45.0,
+      "resolution_px": [
+        960,
+        540
+      ]
+    }
+  },
+  "sensors": [
+    "B01_photoeye",
+    "B02_photoeye"
+  ],
+  "sites": [
+    "pinch_site",
+    "B01_beam",
+    "B02_beam"
+  ],
+  "replay": "Factory.snapshot() records a full state. Factory.restore() does not advance time."
+}
