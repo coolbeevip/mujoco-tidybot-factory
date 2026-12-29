@@ -1,0 +1,13 @@
+.venv/
+.env*
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+*.blend[0-9]*
+MUJOCO_LOG.TXT
+.cache/
+work/
+runs/
+*.log
