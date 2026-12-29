@@ -1,0 +1,200 @@
+{
+  "ok": true,
+  "failures": [],
+  "grid_m": 0.05,
+  "transit_radius_m": 0.39597979746446665,
+  "dock_half_width_m": 0.28,
+  "reachable_cells": 52237,
+  "aisle_required_m": 2.4,
+  "aisle_clear_m": 2.5,
+  "docks": {
+    "A01": {
+      "dock": [
+        -6.65,
+        0.35,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 6.7,
+      "staging_clearance_m": 0.434
+    },
+    "A02": {
+      "dock": [
+        -6.65,
+        3.6,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 11.35,
+      "staging_clearance_m": 0.434
+    },
+    "B01": {
+      "dock": [
+        -0.9,
+        -1.0,
+        3.1415926536
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 1.5,
+      "staging_clearance_m": 0.354
+    },
+    "C01": {
+      "dock": [
+        -2.98,
+        0.97,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 3.55,
+      "staging_clearance_m": 0.529
+    },
+    "C02": {
+      "dock": [
+        3.5,
+        2.82,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 5.9,
+      "staging_clearance_m": 0.454
+    },
+    "B02": {
+      "dock": [
+        3.5,
+        -1.95,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 5.85,
+      "staging_clearance_m": 0.154
+    },
+    "D01": {
+      "dock": [
+        2.72,
+        -3.8,
+        0.0
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 6.1,
+      "staging_clearance_m": 0.454
+    },
+    "E01": {
+      "dock": [
+        6.8,
+        -4.9,
+        -1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 11.3,
+      "staging_clearance_m": 0.434
+    },
+    "E02": {
+      "dock": [
+        2.35,
+        -5.45,
+        -1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 7.4,
+      "staging_clearance_m": 0.434
+    },
+    "F01": {
+      "dock": [
+        -5.6,
+        -5.91,
+        -1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 11.1,
+      "staging_clearance_m": 0.354
+    },
+    "G01": {
+      "dock": [
+        7.59,
+        -0.58,
+        0.0
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 10.5,
+      "staging_clearance_m": 0.354
+    },
+    "H01": {
+      "dock": [
+        -7.59,
+        -3.4,
+        3.1415926536
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 10.6,
+      "staging_clearance_m": 0.424
+    },
+    "M01": {
+      "dock": [
+        -3.28,
+        4.12,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 7.35,
+      "staging_clearance_m": 0.129
+    },
+    "M02": {
+      "dock": [
+        6.72,
+        4.07,
+        1.5707963268
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 10.7,
+      "staging_clearance_m": 0.179
+    },
+    "M03": {
+      "dock": [
+        5.07,
+        1.38,
+        0.0
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 7.5,
+      "staging_clearance_m": 0.179
+    },
+    "A03": {
+      "dock": [
+        -5.895,
+        -2.36683956,
+        2.0943951024
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 8.4,
+      "staging_clearance_m": 0.42
+    },
+    "E03": {
+      "dock": [
+        5.31552778,
+        -3.20447222,
+        0.7853981634
+      ],
+      "connected": true,
+      "blocked_by": [],
+      "route_m": 8.55,
+      "staging_clearance_m": 0.4307
+    }
+  },
+  "scope": "Planar base access only. Arm, carried parts and autonomous navigation excluded."
+}
