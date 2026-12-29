@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "xml_sha256": "75a60974cfd49119ea5781150c46eb13b26f0aca55e4ab446417134732482bca",
+  "mujoco": "4.0.0",
+  "time_s": 0.7680000000000006,
+  "camera_count": 22,
+  "subset": true,
+  "missing": [
+    "B01_camera",
+    "B02_camera",
+    "D01_camera",
+    "assembly_station",
+    "base",
+    "charging_station",
+    "factory_entrance",
+    "factory_eye_level",
+    "factory_overview",
+    "factory_top",
+    "industrial_details",
+    "input_conveyor",
+    "material_warehouse",
+    "monitor",
+    "output_conveyor",
+    "quality_inspection",
+    "robot_follow",
+    "robot_front",
+    "robot_side"
+  ],
+  "unknown": [],
+  "registry_matches": true,
+  "names_aligned": true,
+  "method": "Pixel-centre rays on a 23 by 17 grid. Use 3 by 3 patches sharing one geom ID. Require at least 15 matching rays, at least 90% ID agreement and 95% of matched depths within 1 mm plus 0.2% of optical-axis depth.",
+  "views": {
+    "robot_hero": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 305,
+        "geom_id_matches": 293,
+        "depth_matches": 293,
+        "median_error_m": 3.5523508658208414e-05,
+        "p95_error_m": 0.0006655964084959718,
+        "max_error_m": 0.0009692679929766967
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 37,
+      "depth_range_m": [
+        1.642541527748108,
+        11.762887001037598
+      ]
+    },
+    "cnc_machine": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 302,
+        "geom_id_matches": 281,
+        "depth_matches": 281,
+        "median_error_m": 5.101437918764162e-05,
+        "p95_error_m": 0.0003008562450075303,
+        "max_error_m": 0.0012342986301758785
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 9,
+      "depth_range_m": [
+        1.6371737718582153,
+        9.375222206115723
+      ]
+    },
+    "wrist": {
+      "ok": true,
+      "checks": {
+        "rgb": true,
+        "timestamp": true,
+        "pose": true,
+        "projection": true,
+        "depth": true,
+        "instances": true
+      },
+      "rays": {
+        "ok": true,
+        "sampled": 381,
+        "geom_id_matches": 381,
+        "depth_matches": 381,
+        "median_error_m": 2.918868040047151e-07,
+        "p95_error_m": 4.110988373606794e-07,
+        "max_error_m": 1.032219180352456e-06
+      },
+      "resolution_px": [
+        960,
+        540
+      ],
+      "visible_body_count": 10,
+      "depth_range_m": [
+        0.11896663904190063,
+        0.9387567043304443
+      ]
+    }
+  }
+}
