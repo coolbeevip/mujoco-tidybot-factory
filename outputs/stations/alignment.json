@@ -1,0 +1,200 @@
+{
+  "version": "5.2.1 LTS",
+  "renderer": "cycles",
+  "device": "METAL",
+  "resolution": "1280x720",
+  "samples": 18,
+  "checks": [
+    {
+      "time_s": 0.0,
+      "geometries": 312,
+      "lines": {
+        "B01": {
+          "speed": 0.0,
+          "phase": 0.0,
+          "roller_angle": 0.0,
+          "gate": true,
+          "detected": false,
+          "auto": false,
+          "fed": 0
+        },
+        "B02": {
+          "speed": 0.0,
+          "phase": 0.0,
+          "roller_angle": 0.0,
+          "gate": true,
+          "detected": false,
+          "auto": false,
+          "fed": 0
+        }
+      },
+      "max_geom_position_m": 1.2001171561970796e-05,
+      "max_geom_rotation_component": 7.26813982165897e-07,
+      "bodies": 92,
+      "max_position_m": 3.1972989330009504e-07,
+      "max_rotation_rad": 2.1616058148749887e-07,
+      "max_px": 0.0007118788301091599,
+      "mean_px": 0.00010068699919441139,
+      "failed": [],
+      "cameras": {
+        "factory_overview": {
+          "points": 32,
+          "max_px": 0.0001262668529051225,
+          "mean_px": 8.709190766489645e-05
+        },
+        "factory_top": {
+          "points": 32,
+          "max_px": 4.9677330087901056e-05,
+          "mean_px": 2.1684562498417956e-05
+        },
+        "factory_entrance": {
+          "points": 32,
+          "max_px": 0.00013037523181913242,
+          "mean_px": 5.86940979691067e-05
+        },
+        "factory_eye_level": {
+          "points": 32,
+          "max_px": 8.088041942420678e-05,
+          "mean_px": 4.300143830661663e-05
+        },
+        "robot_hero": {
+          "points": 32,
+          "max_px": 0.00015191891485602163,
+          "mean_px": 8.098978451755386e-05
+        },
+        "input_conveyor": {
+          "points": 32,
+          "max_px": 0.00029264024646491796,
+          "mean_px": 0.00022906192609908833
+        },
+        "output_conveyor": {
+          "points": 32,
+          "max_px": 0.00010867901132978746,
+          "mean_px": 7.346405124403369e-05
+        },
+        "cnc_machine": {
+          "points": 32,
+          "max_px": 0.00010611263303609275,
+          "mean_px": 4.5401333713918445e-05
+        },
+        "assembly_station": {
+          "points": 32,
+          "max_px": 0.00016665858857826507,
+          "mean_px": 7.634290631405967e-05
+        },
+        "quality_inspection": {
+          "points": 32,
+          "max_px": 0.0002277930240562107,
+          "mean_px": 0.00017037683248540412
+        },
+        "material_warehouse": {
+          "points": 32,
+          "max_px": 0.00011124787278775398,
+          "mean_px": 5.395132676638716e-05
+        },
+        "charging_station": {
+          "points": 9,
+          "max_px": 0.000334064335635252,
+          "mean_px": 0.0001836619467666009
+        },
+        "industrial_details": {
+          "points": 32,
+          "max_px": 0.00023281878918210406,
+          "mean_px": 0.00015376218206274126
+        },
+        "monitor": {
+          "points": 32,
+          "max_px": 0.00012339823171440573,
+          "mean_px": 4.079803886450319e-05
+        },
+        "robot_front": {
+          "points": 32,
+          "max_px": 0.00014631687505256818,
+          "mean_px": 0.00010763166962528647
+        },
+        "robot_side": {
+          "points": 32,
+          "max_px": 0.00011560718730308804,
+          "mean_px": 8.3504850522331e-05
+        },
+        "base": {
+          "points": 2,
+          "max_px": 0.00025305672917505403,
+          "mean_px": 0.00024098273095546455
+        },
+        "robot_follow": {
+          "points": 32,
+          "max_px": 0.0002570585269662567,
+          "mean_px": 0.00017441994510101146
+        },
+        "wrist": {
+          "points": 11,
+          "max_px": 0.0007118788301091599,
+          "mean_px": 0.0003262703832864358
+        },
+        "B01_camera": {
+          "points": 13,
+          "max_px": 0.00018575113961105671,
+          "mean_px": 9.301501297796524e-05
+        },
+        "B02_camera": {
+          "points": 11,
+          "max_px": 0.000233059290501886,
+          "mean_px": 9.787485907925517e-05
+        },
+        "D01_camera": {
+          "points": 5,
+          "max_px": 0.00017294057832397132,
+          "mean_px": 0.00013428108174714539
+        }
+      }
+    }
+  ],
+  "renders": [
+    {
+      "name": "factory_top",
+      "time_s": 0.0,
+      "seconds": 5.545555707998574
+    },
+    {
+      "name": "factory_entrance",
+      "time_s": 0.0,
+      "seconds": 9.943242624867707
+    },
+    {
+      "name": "output_conveyor",
+      "time_s": 0.0,
+      "seconds": 9.884604084072635
+    },
+    {
+      "name": "cnc_machine",
+      "time_s": 0.0,
+      "seconds": 8.793163458118215
+    },
+    {
+      "name": "assembly_station",
+      "time_s": 0.0,
+      "seconds": 10.156824582954869
+    },
+    {
+      "name": "quality_inspection",
+      "time_s": 0.0,
+      "seconds": 9.903871583985165
+    },
+    {
+      "name": "material_warehouse",
+      "time_s": 0.0,
+      "seconds": 9.438290250021964
+    },
+    {
+      "name": "charging_station",
+      "time_s": 0.0,
+      "seconds": 8.952809958020225
+    },
+    {
+      "name": "industrial_details",
+      "time_s": 0.0,
+      "seconds": 9.314150082878768
+    }
+  ]
+}
