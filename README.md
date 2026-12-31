@@ -32,6 +32,8 @@ Use `mjpython` for the macOS viewer. On Linux use `python` with a working graphi
 
 ## See the same instant twice
 
+When recording with `--xml`, the CLI reads the scene, quality and seed from the adjacent JSON only when its XML digest matches. Generation flags have no effect on an existing model. Missing or unverified build metadata yields null values. Replay these recordings with the original `--xml`. A stale digest stops recording before the output is opened.
+
 At 0.768 seconds the flange has reached the stop and the CNC door is opening. Open the [recording](outputs/replay/demo.jsonl) in the viewer or render frame 24 with [Blender 5.2](https://www.blender.org/download/).
 
 | MuJoCo | Blender Cycles |

@@ -72,3 +72,30 @@ def test_randomized_stock_uses_station_frame():
             assert part["world_position_m"][axis] - entry["world_position_m"][axis] == pytest.approx(
                 cfg["lateral_m"][index + number - 1], abs=1.0e-8
             )
+
+
+def test_recording_uses_actual_build_seed(tmp_path):
+    from types import SimpleNamespace
+    from industrial_sim import cli
+
+    output = tmp_path / "recording.jsonl"
+    args = SimpleNamespace(
+        xml=SCENE, scene="other", quality="low", seed=789, camera="free", key="line",
+        replay=None, record=output, headless=True, demo=False, duration=.032,
+    )
+    cli.run(args)
+    frames = [json.loads(line) for line in output.read_text().splitlines()]
+    assert all(f["config"] == dict(scene="factory_default", quality="balanced", seed=42)
+               for f in frames)
+
+
+def test_unverified_build_metadata(tmp_path):
+    from industrial_sim.cli import recorded_config
+
+    xml = tmp_path / "custom.xml"
+    meta = xml.with_suffix(".json")
+    meta.write_text(json.dumps({"config": {"seed": 999}}))
+    assert recorded_config(xml, "current")["seed"] is None
+    meta.write_text(json.dumps({"xml_sha256": "older"}))
+    with pytest.raises(ValueError, match="does not match"):
+        recorded_config(xml, "current")

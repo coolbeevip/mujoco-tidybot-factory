@@ -1,5 +1,6 @@
 """Generate an offline MJCF and its resolved, backend-independent station registry."""
 
+import hashlib
 import json
 import math
 import xml.etree.ElementTree as ET
@@ -202,7 +203,8 @@ def generate(scene="factory_default", quality="balanced", seed=42, output_path=S
     ET.indent(root)
     tree.write(path, encoding="unicode")
     mj.MjModel.from_xml_path(str(path))
-    path.with_suffix(".json").write_text(json.dumps(dict(config=cfg, labels=labels), indent=2) + "\n")
+    metadata = dict(config=cfg, labels=labels, xml_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    path.with_suffix(".json").write_text(json.dumps(metadata, indent=2) + "\n")
     if path == SCENE:
         defs = ROOT / "scenes/definitions"
         defs.mkdir(parents=True, exist_ok=True)

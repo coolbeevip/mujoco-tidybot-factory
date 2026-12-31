@@ -141,6 +141,7 @@ def test_headless_cli_replay_never_integrates(cell, tmp_path, monkeypatch, capsy
     cli.run(args)
     report = capsys.readouterr().out
     frames = [json.loads(line) for line in log.read_text().splitlines()]
+    assert frames[0]["config"] == dict(scene=None, quality=None, seed=None)
     assert frames[0]["time"] == 0.
     assert frames[-1]["time"] == pytest.approx(.82)
     assert frames[-1]["lines"]["B01"]["detected"]

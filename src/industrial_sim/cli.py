@@ -166,6 +166,20 @@ def _frames(path):
                 yield json.loads(line)
 
 
+def recorded_config(xml, fingerprint):
+    """Only attribute a build seed when the sidecar identifies this exact XML."""
+    sidecar = xml.with_suffix(".json")
+    unknown = dict(scene=None, quality=None, seed=None)
+    if not sidecar.exists():
+        return unknown
+    metadata = json.loads(sidecar.read_text(encoding="utf-8"))
+    if not metadata.get("xml_sha256"):
+        return unknown
+    if metadata["xml_sha256"] != fingerprint:
+        raise ValueError(f"Build metadata does not match XML: {sidecar}")
+    return {key: metadata["config"][key] for key in unknown}
+
+
 def run(args):
     frames = _frames(args.replay)
     frame = next(frames, None)
@@ -174,11 +188,15 @@ def run(args):
     config = frame["config"] if frame else dict(scene=args.scene, quality=args.quality, seed=args.seed)
     xml = args.xml
     if xml is None:
+        if frame and any(config.get(key) is None for key in ("scene", "quality", "seed")):
+            raise ValueError("Unknown build configuration. Replay with --xml and the original XML.")
         from .build import generate
 
         xml = ROOT / "scenes" / "mujoco" / "interactive.xml"
         generate(config["scene"], config["quality"], config["seed"], xml)
     fingerprint = hashlib.sha256(xml.read_bytes()).hexdigest()
+    if args.xml is not None and args.record:
+        config = recorded_config(xml, fingerprint)
     if frame and fingerprint != frame["xml_sha256"]:
         raise ValueError("The recorded scene differs from the loaded XML. Use --xml with the original file.")
     env = Factory(xml, args.key)
@@ -240,7 +258,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scene", default="factory_default")
     parser.add_argument("--quality", choices=("low", "balanced", "high"), default="balanced")
-    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--seed", type=int, default=42, help="Generation seed, ignored with --xml")
     parser.add_argument("--xml", type=Path, help="load an existing XML instead of generating a scene")
     parser.add_argument("--key", default="line", help="initial static pose")
     parser.add_argument("--camera", default="robot_hero")
