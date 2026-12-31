@@ -400,6 +400,45 @@ def _line_test(env, zone):
     )
 
 
+def _powered_hold(env, speed):
+    """Observe both leading parts for one second after approach and initial impact."""
+    env.reset("line")
+    m, d = env.model, env.data
+    n = round(1 / m.opt.timestep)
+    for zone in env.lines.ids:
+        env.lines.set_speed(zone, speed)
+    env.step(n)
+    targets = {}
+    for zone in env.lines.ids:
+        name = zone + "_part_00"
+        targets[zone] = (
+            m.body(name).id, d.joint(name + "_free"),
+            m.geom(zone + "_belt").id, m.geom(zone + "_stop").id,
+        )
+    samples = {zone: [] for zone in targets}
+    for _ in range(n):
+        env.step()
+        contacts = d.contact
+        pairs = contacts.geom[(contacts.efc_address >= 0) & (contacts.dist <= 0)]
+        bodies = m.geom_bodyid[pairs]
+        for zone, (body, joint, belt, stop) in targets.items():
+            touching = pairs[(bodies == body).any(axis=1)]
+            samples[zone].append((*joint.qpos[:3], joint.qvel[2], belt in touching, stop in touching))
+    results = {}
+    for zone, rows in samples.items():
+        values = np.asarray(rows)
+        span = np.ptp(values[:, :3], axis=0)
+        rms = float(np.sqrt(np.mean(values[:, 3] ** 2)))
+        support, blocked = values[:, 4:].mean(axis=0)
+        results[zone] = dict(
+            ok=bool(span.max() <= .0001 and rms <= .001 and min(support, blocked) >= .99),
+            span_xyz_m=span.tolist(), vertical_rms_m_s=rms,
+            belt_fraction=float(support), stop_fraction=float(blocked),
+        )
+    return dict(ok=all(row["ok"] for row in results.values()), speed_m_s=speed,
+                timestep_s=m.opt.timestep, samples=n, lines=results)
+
+
 def _door_test(env):
     env.reset("aisle")
     travel = []
@@ -749,6 +788,9 @@ def validate(skip_variants=False, viewer=False):
         "bin": _drop(env, registry, True),
         "B01": _line_test(env, "B01"),
         "B02": _line_test(env, "B02"),
+        "hold_slow": _powered_hold(env, .10),
+        "hold_fast": _powered_hold(env, .20),
+        "hold_max": _powered_hold(env, .30),
         "C01": _door_test(env),
         "replay": _replay(env),
         "stability": _burn_in(env),

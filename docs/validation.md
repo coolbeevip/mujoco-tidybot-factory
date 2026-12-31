@@ -7,7 +7,7 @@ The published run used an Apple M1 Pro with 32 GiB memory, macOS 15.7.3 arm64, P
 | Check | Observed result |
 | --- | --- |
 | Offline inputs | 30 original Menagerie files, two component licenses and seven material files passed hash checks. Both upstream XML models and the integrated factory loaded |
-| 60-second run | 30,000 steps at 2 ms with both belts powered. No simulator warnings, all ten parts retained, maximum sampled penetration 0.452 mm at 40 ms intervals |
+| 60-second run | 30,000 steps at 2 ms with both belts powered. No simulator warnings, all ten parts retained, maximum sampled penetration 0.432 mm at 40 ms intervals |
 | Equipment | Both lines passed feed interlock, two-speed transport, stop, coasting, release and off-belt checks. C01 travelled 0.96 m and returned |
 | Falling parts | The test carton fell 50.03 mm in 100 ms. It rested on the table and all eight corners fit inside E02 in separate trials |
 | Static access | 17 clear stowed docks. The 16 non-charging stations yielded 13 geometric approach solutions, 10 collision-free at the tested lower height |
@@ -20,15 +20,29 @@ The lower approaches passed for A01, A02, B01, B02, C01 with the door open, C02,
 
 [Physics and variant results](../outputs/checks/physics.json) · [Camera rays](../outputs/checks/cameras.json) · [Moving snapshot](../outputs/checks/replay.json) · [Replay alignment](../outputs/replay/alignment.json)
 
+### Powered stops
+
+The flat belt and exit sections use a sliding coefficient of 0.30 with priority 1 so the stock material cannot raise it during mixing. Impedance rises from 0.01 to 0.99 over 0.2 mm with a 20 ms time constant and damping ratio 1. These settings model a low-backpressure belt and have no hardware calibration. The drums, gate, workpieces, solver and 2 ms timestep retain their original settings.
+
+The physics suite drives both lines at 0.10, 0.20 and 0.30 m/s in separate trials. Allow one second for transport and impact, then sample each physics step for one second. Each leading part must stay within a 0.1 mm span on each world axis, keep vertical RMS speed at or below 1 mm/s and maintain contact with each of the gate and belt in at least 99% of samples. Incoming stock can cause later transients. The 60-second accumulation check measures retention and sampled penetration separately.
+
+For an independent comparison with a sibling checkout of [mujoco-skills](https://github.com/coolbeevip/mujoco-skills), run the [acceptance plan](../configs/powered_hold.json) from the factory root. It drives the flat surfaces at 0.10 m/s without feeding, samples both endpoints of the hold, bounds total RMS speed and verifies release at 2, 1 and 0.5 ms.
+
+```bash
+uv run python ../mujoco-skills/skills/mujoco/scripts/mujoco_acceptance.py scenes/mujoco/scene.xml --key line --plan configs/powered_hold.json --out runs/hold.json
+```
+
+At 2 ms the B01 flange previously moved through a 0.576 mm vertical span and touched the belt in 24.8% of samples. With the updated belt both leading parts stayed below 0.001 mm vertical span and maintained both contacts in every sample at all three timesteps. The separate line tests cover coasting, interlocks and discharge.
+
 ### Projection and timing
 
-At 1920 × 1080 the initial [projection test](../outputs/blender/alignment.json) measured 0.000151 px mean and 0.001068 px maximum error using Blender’s projection function and the MuJoCo camera matrices. The replay sampled every eighth record from 0 to 5.888 seconds. Its maximum was 0.001636 px. Body origins agreed within 0.00000032 m. The largest sampled geom difference was 0.0000121 m, including small Blender-only offsets to separate coincident paint layers. Defaults are 0.08 px and 0.00002 m. These compare transforms and projection mathematics. Rasterized visibility, light and edge sampling differ.
+At 1920 × 1080 the initial [projection test](../outputs/blender/alignment.json) measured 0.000151 px mean and 0.001068 px maximum error using Blender’s projection function and the MuJoCo camera matrices. The replay sampled every eighth record from 0 to 5.888 seconds. Its maximum was 0.001514 px. Body origins agreed within 0.00000032 m. The largest sampled geom difference was 0.0000121 m, including small Blender-only offsets to separate coincident paint layers. Defaults are 0.08 px and 0.00002 m. These compare transforms and projection mathematics. Rasterized visibility, light and edge sampling differ.
 
 The independent native check uses a 23 × 17 ray grid with uniform 3 × 3 ID patches. It requires at least 15 matches, 90% ID agreement and 95% of ID matches within 1 mm plus 0.2% of axial depth. macOS OpenGL warned that ARB_clip_control was unavailable. Depth figures apply to sampled surfaces only.
 
 ### Performance on the test Mac
 
-The balanced model loaded in 0.154 s in the full run. Its 4,187 geoms include 858 colliders. It has 58 meshes, 137,204 mesh triangles and 6,191,901 decoded texture bytes. The headless 60 s run took 15.37 s, or 3.90× real time.
+The balanced model loaded in 0.107 s in the full run. Its 4,187 geoms include 858 colliders. It has 58 meshes, 137,204 mesh triangles and 6,191,901 decoded texture bytes. The headless 60 s run took 15.32 s, or 3.92× real time.
 
 | Quality | Geoms | Mesh triangles | Decoded texture bytes | Native RGB frames/s |
 | --- | ---: | ---: | ---: | ---: |

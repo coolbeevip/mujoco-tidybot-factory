@@ -196,9 +196,11 @@ def build(s, length, width, height):
     stop = end - .111
     for name, left, right in (("belt", -end + RADIUS, stop - .006),
                               ("exit", stop + .006, end - RADIUS)):
+        # Low-backpressure accumulation belt. Override stock friction on the flat
+        # runs only and ramp impedance over 0.2 mm so sliding stock stays supported.
         s.box(((left + right)/2, 0, height - .009), (right - left, width, .018),
-              "belt", name, collide=True, surfacevel="0 0 0", friction=".86 .003 .0001",
-              solref=".006 1", solimp=".95 .99 .001")
+              "belt", name, collide=True, surfacevel="0 0 0", priority=1,
+              friction=".30 .003 .0001", solref=".02 1", solimp=".01 .99 .0002")
         s.box(((left + right)/2, 0, height - 2*RADIUS + .003),
               (right - left, width, .006), "belt")
     gate = s.body("gate", (stop, 0, height - .006))

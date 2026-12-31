@@ -2227,9 +2227,9 @@
       <geom name="B01_g00308" type="box" pos="-0.865 -0.109 1.251" size="0.0165 0.041 0.0025" material="led" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <geom name="B01_g00309" type="box" pos="-0.865 0.109 1.261" size="0.019 0.044 0.0085" material="dark" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <geom name="B01_g00310" type="box" pos="-0.865 0.109 1.251" size="0.0165 0.041 0.0025" material="led" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
-      <geom name="B01_belt" type="box" pos="-0.0355 0 0.741" size="1.6685 0.25 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" friction=".86 .003 .0001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom name="B01_belt" type="box" pos="-0.0355 0 0.741" size="1.6685 0.25 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" priority="1" friction=".30 .003 .0001" solref=".02 1" solimp=".01 .99 .0002" />
       <geom name="B01_g00311" type="box" pos="-0.0355 0 0.661" size="1.6685 0.25 0.003" material="belt" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
-      <geom name="B01_exit" type="box" pos="1.6745 0 0.741" size="0.0295 0.25 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" friction=".86 .003 .0001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom name="B01_exit" type="box" pos="1.6745 0 0.741" size="0.0295 0.25 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" priority="1" friction=".30 .003 .0001" solref=".02 1" solimp=".01 .99 .0002" />
       <geom name="B01_g00312" type="box" pos="1.6745 0 0.661" size="0.0295 0.25 0.003" material="belt" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <body name="B01_gate" pos="1.639 0 0.744" euler="0 0 0">
         <inertial pos="0 0 0" mass=".44" diaginertia=".007 .00046 .0066" />
@@ -3196,9 +3196,9 @@
       <geom name="B02_g00317" type="box" pos="-0.615 -0.109 1.251" size="0.0165 0.041 0.0025" material="led" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <geom name="B02_g00318" type="box" pos="-0.615 0.109 1.261" size="0.019 0.044 0.0085" material="dark" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <geom name="B02_g00319" type="box" pos="-0.615 0.109 1.251" size="0.0165 0.041 0.0025" material="led" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
-      <geom name="B02_belt" type="box" pos="-0.0355 0 0.741" size="1.4185 0.225 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" friction=".86 .003 .0001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom name="B02_belt" type="box" pos="-0.0355 0 0.741" size="1.4185 0.225 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" priority="1" friction=".30 .003 .0001" solref=".02 1" solimp=".01 .99 .0002" />
       <geom name="B02_g00320" type="box" pos="-0.0355 0 0.661" size="1.4185 0.225 0.003" material="belt" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
-      <geom name="B02_exit" type="box" pos="1.4245 0 0.741" size="0.0295 0.225 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" friction=".86 .003 .0001" solref=".006 1" solimp=".95 .99 .001" />
+      <geom name="B02_exit" type="box" pos="1.4245 0 0.741" size="0.0295 0.225 0.009" material="belt" euler="0 0 0" contype="1" conaffinity="1" group="0" surfacevel="0 0 0" priority="1" friction=".30 .003 .0001" solref=".02 1" solimp=".01 .99 .0002" />
       <geom name="B02_g00321" type="box" pos="1.4245 0 0.661" size="0.0295 0.225 0.003" material="belt" euler="0 0 0" contype="0" conaffinity="0" group="2" mass="0" />
       <body name="B02_gate" pos="1.389 0 0.744" euler="0 0 0">
         <inertial pos="0 0 0" mass=".44" diaginertia=".007 .00046 .0066" />

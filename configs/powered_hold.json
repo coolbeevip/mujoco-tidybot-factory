@@ -1,0 +1,89 @@
+{
+  "max_penetration_m": 0.002,
+  "timestep_divisors": [
+    2,
+    4
+  ],
+  "stages": [
+    {
+      "name": "approach",
+      "steps": 500,
+      "surfacevel": {
+        "B01_belt": [
+          0.1,
+          0,
+          0
+        ],
+        "B02_belt": [
+          0.1,
+          0,
+          0
+        ],
+        "B01_exit": [
+          0.1,
+          0,
+          0
+        ],
+        "B02_exit": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      "dx": {
+        "B01_part_00": [
+          0.02,
+          0.09
+        ]
+      },
+      "dy": {
+        "B02_part_00": [
+          -0.09,
+          -0.02
+        ]
+      }
+    },
+    {
+      "name": "hold",
+      "steps": 500,
+      "hold": {
+        "B01_part_00": {
+          "max_span_m": 0.0001,
+          "max_rms_speed_m_s": 0.001,
+          "contact_fraction": {
+            "B01_belt": 0.99,
+            "B01_stop": 0.99
+          }
+        },
+        "B02_part_00": {
+          "max_span_m": 0.0001,
+          "max_rms_speed_m_s": 0.001,
+          "contact_fraction": {
+            "B02_belt": 0.99,
+            "B02_stop": 0.99
+          }
+        }
+      }
+    },
+    {
+      "name": "release",
+      "steps": 400,
+      "ctrl": {
+        "B01_gate_drive": 0.062,
+        "B02_gate_drive": 0.062
+      },
+      "dx": {
+        "B01_part_00": [
+          0.045,
+          0.085
+        ]
+      },
+      "dy": {
+        "B02_part_00": [
+          -0.085,
+          -0.045
+        ]
+      }
+    }
+  ]
+}

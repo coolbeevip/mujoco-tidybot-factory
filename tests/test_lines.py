@@ -10,6 +10,7 @@ import pytest
 from industrial_sim import cli, lines, parts
 from industrial_sim.builder import elem, station
 from industrial_sim.runtime import Factory
+from industrial_sim.validation import _powered_hold
 
 
 def line_xml(path, quality="balanced"):
@@ -73,6 +74,15 @@ def test_gates_and_detectors_on_rotated_lines(cell):
         assert d.joint(zone + "_gate_slide").qpos[0] > .060
     assert d.body("B01_part_00").xpos[0] > 1.64
     assert d.body("B02_part_00").xpos[1] < -.40
+
+
+@pytest.mark.parametrize("speed", [.10, .20, .30])
+def test_powered_hold_at_two_timesteps(cell, speed):
+    cell.model.opt.impratio = 10
+    for dt in (.002, .001):
+        cell.model.opt.timestep = dt
+        result = _powered_hold(cell, speed)
+        assert result["ok"], result
 
 
 def test_stop_slip_and_magazine_interlock(cell):

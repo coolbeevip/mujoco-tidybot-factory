@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "xml_sha256": "75a60974cfd49119ea5781150c46eb13b26f0aca55e4ab446417134732482bca",
+  "xml_sha256": "3f3d0cdbcda83f3de47c4c03d5ede7c46a29a8d0a9f3d5dbbc5b1641452e8743",
   "mujoco": "4.0.0",
   "time_s": 0.7680000000000006,
   "camera_count": 22,
@@ -104,9 +104,9 @@
         "sampled": 381,
         "geom_id_matches": 381,
         "depth_matches": 381,
-        "median_error_m": 2.918868040047151e-07,
-        "p95_error_m": 4.110988373606794e-07,
-        "max_error_m": 1.032219180352456e-06
+        "median_error_m": 2.938145904352041e-07,
+        "p95_error_m": 4.143021401503688e-07,
+        "max_error_m": 1.7409067953333413e-06
       },
       "resolution_px": [
         960,
